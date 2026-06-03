@@ -1,0 +1,21 @@
+import wollok.game.*
+import fantasma.*
+import pakman.*
+import example.pepita
+
+program PakmanGame {
+	const blinky = new Fantasma()
+	game.title("Pakman")
+	game.height(20)
+	game.width(20)
+	game.boardGround("Tierra.png")
+	game.addVisual(blinky)
+	game.addVisual(pakman)
+	game.onTick(800, "PERSEGUIR", {persecucion.avanzar(blinky)})
+	// add assets in asset folder, for example, for the background
+  // game.boardGround("fondo2.jpg")
+
+
+	game.start()
+}
+
